@@ -1,0 +1,28 @@
+--cpu=Cortex-M4.fp.sp
+"avproject\startup_stm32f407xx.o"
+"avproject\main.o"
+"avproject\stm32f4xx_it.o"
+"avproject\stm32f4xx_hal_msp.o"
+"avproject\stm32f4xx_hal_i2c.o"
+"avproject\stm32f4xx_hal_i2c_ex.o"
+"avproject\stm32f4xx_hal_rcc.o"
+"avproject\stm32f4xx_hal_rcc_ex.o"
+"avproject\stm32f4xx_hal_flash.o"
+"avproject\stm32f4xx_hal_flash_ex.o"
+"avproject\stm32f4xx_hal_flash_ramfunc.o"
+"avproject\stm32f4xx_hal_gpio.o"
+"avproject\stm32f4xx_hal_dma_ex.o"
+"avproject\stm32f4xx_hal_dma.o"
+"avproject\stm32f4xx_hal_pwr.o"
+"avproject\stm32f4xx_hal_pwr_ex.o"
+"avproject\stm32f4xx_hal_cortex.o"
+"avproject\stm32f4xx_hal.o"
+"avproject\stm32f4xx_hal_exti.o"
+"avproject\stm32f4xx_hal_tim.o"
+"avproject\stm32f4xx_hal_tim_ex.o"
+"avproject\stm32f4xx_hal_uart.o"
+"avproject\system_stm32f4xx.o"
+--strict --scatter "AVProject\AVProject.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "AVProject.map" -o AVProject\AVProject.axf
